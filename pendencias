@@ -1,0 +1,4 @@
+No package.JSON:
+ - Inserir "description": "Construction",ela esta faltando.
+ - Inserir "licenses": "None",ela esta faltando.
+ - Inserir "repository": [ { "type": "INSERIR --- IGNORE ---", "url": "git+https://github.com/npm/node-semver.git" } ],ela esta faltando.

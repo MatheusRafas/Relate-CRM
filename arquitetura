@@ -1,0 +1,197 @@
+|-- src
+ |-- controllers
+ |-- services
+ |-- repositories
+ |-- middlewares
+ |-- routes
+ |-- schemas
+ |-- types
+ |-- utils
+ |-- config'
+ |-- prisma'
+ |-- database
+ |-- errors
+ |-- app.ts'
+ |-- server.ts
+
+ ------------------
+
+ 🧱 FASE 1 — FUNDAMENTOS (OBRIGATÓRIA)
+
+Antes de começar.
+
+✅ O QUE VOCÊ PRECISA SABER
+1️⃣ Node.js + Express
+
+Você precisa entender:
+
+routes
+request
+response
+middleware
+📚 Onde estudar
+Melhor conteúdo gratuito
+Documentação oficial
+
+Node.js Docs
+
+Express.js Docs
+
+Curso YouTube (muito bom)
+
+Node.js + Express Course - freeCodeCamp
+
+Conteúdo PT-BR
+
+Rocketseat Node.js
+
+🎯 SUA META
+
+Você precisa conseguir:
+
+GET /users
+POST /users
+
+sem copiar.
+
+🧱 FASE 2 — TYPESCRIPT
+
+Isso é MUITO importante em Portugal.
+
+📚 Estudar
+types
+interfaces
+DTOs
+Melhor recurso
+
+TypeScript Documentation
+
+YouTube
+
+TypeScript Full Course
+
+🎯 META
+
+Converter API Node para TypeScript.
+
+🧱 FASE 3 — POSTGRESQL
+
+Você precisa aprender banco direito.
+
+📚 Estudar
+Conceitos
+tables
+relations
+foreign keys
+joins
+Ferramenta
+
+PostgreSQL.
+
+Recursos
+
+PostgreSQL Tutorial
+
+🎯 META
+
+Criar tabelas:
+
+users
+clients
+🧱 FASE 4 — PRISMA ORM
+
+Isso aparece MUITO nas vagas.
+
+📚 Docs
+
+Prisma Documentation
+
+🎯 META
+
+Você precisa conseguir:
+
+create user
+find users
+update user
+delete user
+🧱 FASE 5 — JWT AUTH
+
+ESSENCIAL.
+
+📚 Estudar
+token
+login
+auth middleware
+Recursos
+
+JWT Introduction
+
+Tutorial bom
+
+JWT Node.js Tutorial
+
+🎯 META
+
+Rotas protegidas:
+
+POST /login
+
+e
+
+Authorization: Bearer token
+🧱 FASE 6 — ARQUITETURA PROFISSIONAL
+
+Agora você começa parecer dev de empresa.
+
+📁 Estrutura
+src
+ controllers
+ services
+ repositories
+ middlewares
+ routes
+ config
+📚 Estudar
+
+Pesquise:
+
+Node.js MVC architecture
+Conteúdo excelente
+
+MVC Pattern Node.js
+
+🧱 FASE 7 — DOCKER
+
+Muito valorizado em PT.
+
+📚 Estudar
+Dockerfile
+docker-compose
+Melhor começo
+
+Docker Tutorial for Beginners
+
+🎯 META
+
+Rodar:
+
+app + postgres
+🧱 FASE 8 — TESTES
+
+Poucos juniors sabem isso.
+
+Isso diferencia MUITO.
+
+📚 Ferramentas
+Jest
+Supertest
+Recursos
+
+Jest Documentation
+
+🎯 META
+
+Testar:
+
+POST /login
+POST /clients
